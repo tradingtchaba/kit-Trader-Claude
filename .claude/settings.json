@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python outils/scanner.py:*)",
+      "Bash(python3 outils/scanner.py:*)",
+      "Bash(py outils/scanner.py:*)",
+      "Bash(python outils/entree.py:*)",
+      "Bash(python3 outils/entree.py:*)",
+      "Bash(py outils/entree.py:*)",
+      "Bash(python outils/sortie.py:*)",
+      "Bash(python3 outils/sortie.py:*)",
+      "Bash(py outils/sortie.py:*)",
+      "Bash(python outils/machine.py:*)",
+      "Bash(python3 outils/machine.py:*)",
+      "Bash(py outils/machine.py:*)",
+      "Bash(python outils/budget.py:*)",
+      "Bash(python3 outils/budget.py:*)",
+      "Bash(py outils/budget.py:*)",
+      "Bash(python outils/risque.py:*)",
+      "Bash(python3 outils/risque.py:*)",
+      "Bash(py outils/risque.py:*)",
+      "Bash(python outils/trader.py:*)",
+      "Bash(python3 outils/trader.py:*)",
+      "Bash(py outils/trader.py:*)",
+      "Bash(python --version)",
+      "Bash(python3 --version)",
+      "Bash(py --version)",
+      "Edit(config.json)",
+      "Edit(analyses/journal.csv)"
+    ]
+  }
+}

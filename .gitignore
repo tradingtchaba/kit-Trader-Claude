@@ -1,0 +1,5 @@
+config.json
+analyses/*.txt
+analyses/journal.csv
+__pycache__/
+.claude/settings.local.json

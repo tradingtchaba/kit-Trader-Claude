@@ -1,0 +1,26 @@
+{
+ "compte_eur": 1000,
+ "risque_par_trade_pct": 1,
+ "perte_max_jour_pct": 3,
+ "trades_max_jour": 3,
+ "ratio_min": 1.5,
+ "fourchette_minutes": 30,
+ "stop_atr": 0.25,
+ "objectif_ratio": 2,
+ "simulations": 10000,
+ "marches": [
+  "GC=F",
+  "^NDX",
+  "^GSPC",
+  "^FCHI",
+  "^GDAXI",
+  "EURUSD=X",
+  "BTC-USD",
+  "AAPL",
+  "TSLA",
+  "NVDA",
+  "MC.PA",
+  "AIR.PA"
+ ],
+ "note": "Compte d'essai en euros. Symboles Yahoo Finance : GC=F or, ^NDX Nasdaq 100, ^GSPC S&P 500, ^FCHI CAC 40, ^GDAXI DAX, EURUSD=X euro / dollar, BTC-USD bitcoin, AAPL Apple, TSLA Tesla, NVDA Nvidia, MC.PA LVMH, AIR.PA Airbus"
+}
